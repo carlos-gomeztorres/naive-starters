@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "m4-actividad-individual"
+version = "0.1.0"
+description = "Predicción de Titularidad y Fitness Futbolístico (CRISP-DM, Mixed Naive Bayes)"
+authors = []
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pandas = "^2.3"
+numpy = "^2.3"
+scikit-learn = "^1.8"
+matplotlib = "^3.10"
+seaborn = "^0.13"
+scipy = "^1.17"
+jupyterlab = "^4.5"
+notebook = "^7.5"
+ipykernel = "^6.29"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
